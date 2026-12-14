@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Traininpink Wrapped 2026</title>
+<meta name="description" content="A holiday growth audit for Traininpink from Adapty: what members love, what your prices show and five ideas for 2027.">
+<meta property="og:title" content="Traininpink, your 2026 is wrapped">
+<meta property="og:description" content="What members love, what your prices show and five ideas for 2027. A holiday growth audit from Adapty.">
+<meta property="og:image" content="https://eddieatadapty.github.io/traininpink-flow-rebuild-v2/assets/wrapped/traininpink-wrapped-og.png">
+<meta property="og:url" content="https://eddieatadapty.github.io/traininpink-flow-rebuild-v2/wrapped.html">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eddieatadapty.github.io/traininpink-flow-rebuild-v2/assets/wrapped/traininpink-wrapped-og.png">
+<link rel="icon" href="assets/brand/appstore-icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Traininpink's own colours (brand.json: #684744 #553b39 #7f554f #a5786a #dfd1c9 #f8f5f4, the app's #d2005c pink,
+     their site's seal gold #d4a647 / #9e7329 / #f7d980) + festive pine. Italian audience: a Christmas gift. */
+  --pink:#684744; --pink3:#553B39; --pink2:#DFD1C9; --blush:#F1EBE7; --navy:#2D1E1D; --navy2:#2B1C1F; --night:#1C1213;
+  --purple:#7F554F; --teal:#D2005C; --rose:#D2005C; --buff:#A5786A; --ink:#2D1E1D; --paper:#F8F5F4; --snow:#FCFAF7;
+  --pine:#1F4D35; --pine2:#2E6B4F; --gold:#D4A647; --gold2:#9E7329; --gold3:#F7D980;
+  --sans:'Poppins',-apple-system,system-ui,sans-serif; --serif:'Cormorant Garamond',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--night);color:var(--snow);font-family:var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ───────── gift scene ───────── */
+.scene{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:radial-gradient(120% 90% at 50% 100%,#7F554F 0%,var(--navy2) 50%,var(--night) 100%);overflow:hidden}
+.bokeh{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bokeh i{position:absolute;border-radius:50%;filter:blur(18px);opacity:.26;background:var(--c);animation:drift var(--t) ease-in-out infinite alternate}
+@keyframes drift{to{translate:var(--dx) var(--dy)}}
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.garland{position:absolute;top:0;left:0;right:0;height:96px;pointer-events:none;z-index:1}
+.garland svg{position:absolute;left:0;top:0}
+.bulb{position:absolute;width:11px;height:15px;border-radius:50% 50% 45% 45%;transform:translate(-50%,-1px);
+  background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:lighton .5s var(--on,0s) both,twinkle var(--t,1.6s) ease-in-out calc(var(--on,0s) + .5s) infinite}
+.bulb::before{content:"";position:absolute;left:3px;top:-4px;width:5px;height:5px;background:#3a2a20;border-radius:1px}
+@keyframes lighton{from{opacity:.12;box-shadow:none;filter:grayscale(1)}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.4;box-shadow:0 0 4px 1px var(--c)}}
+.drift{position:absolute;left:0;right:0;bottom:0;height:92px;pointer-events:none;z-index:1}
+.drift svg{width:100%;height:100%;display:block}
+.bar{position:absolute;bottom:14px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;z-index:3;font-size:13px;font-weight:700;color:var(--navy)}
+.bar .brand{opacity:.85}
+.bar .skip{text-decoration:none;border-bottom:1.5px solid rgba(45,30,29,.35)}
+.bar .right{display:flex;align-items:center;gap:14px}
+.seg{display:inline-flex;border-radius:99px;padding:3px;gap:2px;background:rgba(45,30,29,.1)}
+.seg button{font-size:12px;font-weight:800;padding:5px 10px;border-radius:99px;letter-spacing:.04em;opacity:.65;color:var(--navy)}
+.seg button[aria-pressed="true"]{background:var(--pink3);color:var(--snow);opacity:1}
+@media (max-width:520px){.bar .brand{display:none}.bar{justify-content:flex-end}}
+.tlogo{display:inline-block;background:currentColor;-webkit-mask:url(assets/wrapped/traininpink-logo.svg) center/contain no-repeat;mask:url(assets/wrapped/traininpink-logo.svg) center/contain no-repeat;aspect-ratio:216/42}
+.intro{position:relative;z-index:2;text-align:center;padding:0 20px;margin-top:56px}
+.kick{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:flex;flex-direction:column;align-items:center;gap:14px}
+.kick .tlogo{height:22px;color:var(--snow);opacity:.95}
+.intro h1{font-weight:800;font-size:clamp(40px,6.6vw,84px);line-height:.95;letter-spacing:-.035em;margin:14px 0 14px}
+.intro h1 em{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--gold3);letter-spacing:-.01em;font-size:1.12em}
+.intro p{font-size:clamp(15px,1.5vw,18px);opacity:.85;max-width:30em;margin:0 auto;line-height:1.45}
+
+.giftwrap{position:relative;z-index:2;margin-top:clamp(24px,5vh,56px);width:300px;height:280px;display:flex;justify-content:center;align-items:flex-end}
+.dropin{animation:dropin 1.1s cubic-bezier(.3,1.5,.5,1) .25s both}
+@keyframes dropin{from{transform:translateY(-110vh) rotate(-8deg)}}
+.gift{position:relative;font-size:var(--gs,17px);width:16em;height:14em;cursor:pointer;outline:none;
+  animation:wiggle 3.2s ease-in-out 1.6s infinite;transform-origin:50% 100%}
+.gift:focus-visible{outline:3px solid var(--gold);outline-offset:8px;border-radius:12px}
+.gift:hover .g-lid{transform:translateY(-.5em) rotate(-2deg)}
+@keyframes wiggle{0%,62%,100%{transform:rotate(0)}66%{transform:rotate(-4deg)}70%{transform:rotate(4deg)}74%{transform:rotate(-3deg)}78%{transform:rotate(2deg)}82%{transform:rotate(0)}}
+.g-shadow{position:absolute;left:.5em;right:.5em;bottom:-.9em;height:1.6em;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent)}
+.g-box,.g-lid{background-color:var(--pink)}
+.g-box{position:absolute;left:1em;bottom:0;width:14em;height:9.6em;border-radius:.5em;overflow:hidden;
+  background-image:var(--pat-paper),linear-gradient(180deg,#7F554F 0%,#553B39 100%);background-size:4.4em 4.4em,auto;
+  box-shadow:inset 0 -1.2em 1.6em rgba(0,0,0,.2),0 .6em 1.4em rgba(0,0,0,.35)}
+.rib-v{position:absolute;top:0;bottom:0;left:50%;width:2.3em;transform:translateX(-50%);
+  background:linear-gradient(90deg,var(--gold2),var(--gold) 30%,#F7D980 50%,var(--gold) 70%,var(--gold2))}
+.rib-h{position:absolute;left:0;right:0;top:42%;height:2.1em;
+  background:linear-gradient(180deg,var(--gold2),var(--gold) 30%,#F7D980 50%,var(--gold) 70%,var(--gold2))}
+.g-lid{position:absolute;left:0;bottom:9.2em;width:16em;height:3.3em;border-radius:.45em;z-index:3;
+  background-image:var(--pat-paper),linear-gradient(180deg,#8A5E52,#684744);background-size:4.4em 4.4em,auto;
+  box-shadow:0 .35em .6em rgba(0,0,0,.35);transition:transform .25s ease}
+.cap{position:absolute;left:-.35em;right:-.35em;top:-.75em;height:1.9em;z-index:1;filter:drop-shadow(0 .12em .1em rgba(0,0,0,.18))}
+.bow{position:absolute;left:50%;bottom:2.8em;width:8.4em;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 .2em .2em rgba(0,0,0,.3))}
+.g-tag{position:absolute;right:-2.6em;top:5.4em;z-index:4;background:var(--snow);color:var(--ink);font-size:.62em;font-weight:700;
+  padding:.7em .9em .7em 1.5em;border-radius:.3em .5em .5em .3em;transform:rotate(11deg);line-height:1.3;box-shadow:0 .3em .6em rgba(0,0,0,.3);
+  clip-path:polygon(.9em 0,100% 0,100% 100%,.9em 100%,0 50%)}
+.g-tag::before{content:"";position:absolute;left:.7em;top:50%;width:.45em;height:.45em;margin-top:-.22em;border-radius:50%;background:var(--navy2)}
+.g-tag b{display:block;font-family:var(--serif);font-style:italic;font-weight:700;font-size:1.4em;color:var(--pink)}
+.hint{position:relative;z-index:2;margin-top:30px;margin-bottom:70px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hint button{background:var(--snow);color:var(--pink3);font-weight:800;font-size:16px;padding:14px 26px;border-radius:999px;
+  box-shadow:0 10px 30px rgba(212,166,71,.35);animation:pulse 2s ease-in-out infinite}
+.hint button:hover{background:var(--gold3)}
+.hint small{font-size:12.5px;opacity:.7}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+
+.rays{position:absolute;left:50%;bottom:120px;width:620px;height:620px;margin-left:-310px;margin-bottom:-310px;pointer-events:none;
+  opacity:0;transform:scale(.1);transition:opacity .5s,transform .8s cubic-bezier(.2,.9,.3,1)}
+.rays svg{width:100%;height:100%;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mini{position:absolute;left:50%;bottom:90px;width:108px;height:138px;margin-left:-54px;border-radius:12px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;
+  opacity:0;transform:translateY(20px) scale(.3);transition:transform .7s cubic-bezier(.2,1.5,.4,1),opacity .3s;box-shadow:0 14px 30px rgba(0,0,0,.35);z-index:1}
+.mini b{font-weight:900;font-size:34px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.mini span{font-size:11.5px;font-weight:700;line-height:1.15;margin-top:6px}
+.mini.m1{background:var(--navy);color:var(--snow)} .mini.m1 b{color:var(--gold)}
+.mini.m2{background:var(--rose);color:#fff}
+.mini.m3{background:var(--snow);color:var(--ink);width:124px;margin-left:-62px} .mini.m3 b{color:var(--pink);font-size:24px}
+.scene.opened .gift{animation:none}
+.scene.opened .g-lid{transform:translate(-3em,-11em) rotate(-30deg);opacity:0;transition:transform .7s cubic-bezier(.3,.7,.2,1),opacity .4s .45s}
+.scene.opened .rays{opacity:.9;transform:scale(1)}
+.scene.opened .mini{opacity:1}
+.scene.opened .mini.m1{transform:translate(-124px,-150px) rotate(-12deg);transition-delay:.25s}
+.scene.opened .mini.m2{transform:translate(0,-190px) rotate(2deg);transition-delay:.35s}
+.scene.opened .mini.m3{transform:translate(124px,-140px) rotate(12deg);transition-delay:.45s}
+.scene.opened .hint,.scene.opened .intro{opacity:.15;transition:opacity .5s}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+
+/* ───────── story ───────── */
+.storywrap{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;
+  background:rgba(28,18,19,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.storywrap.on{opacity:1;visibility:visible}
+.story{--H:min(92vh,880px);height:var(--H);width:calc(var(--H)*9/16);max-width:100vw;position:relative;border-radius:22px;overflow:hidden;
+  container-type:size;transform:scale(.6) translateY(30%);transition:transform .6s cubic-bezier(.2,.9,.25,1);box-shadow:0 40px 100px rgba(0,0,0,.6);
+  user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.storywrap.on .story{transform:none}
+.side{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:rgba(247,250,251,.12);display:grid;place-items:center;z-index:2;font-size:22px}
+.side:hover{background:rgba(247,250,251,.22)}
+.side.prev{right:calc(50% + var(--sw)/2 + 20px)} .side.next{left:calc(50% + var(--sw)/2 + 20px)}
+@media (max-width:640px){
+  .story{--H:100dvh;width:100vw;height:100dvh;border-radius:0}
+  .side{display:none}
+}
+#ssnow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.bars{position:absolute;top:3cqw;left:3.6cqw;right:3.6cqw;display:flex;gap:1cqw;z-index:6}
+.pb{flex:1;height:.75cqw;min-height:3px;border-radius:9px;background:rgba(255,255,255,.32);overflow:hidden}
+.pb i{display:block;height:100%;width:0;background:#fff;border-radius:9px}
+.shead{position:absolute;top:6.4cqw;left:4.4cqw;right:3cqw;display:flex;align-items:center;gap:1.6cqw;z-index:6;font-size:3.3cqw;font-weight:700}
+.pmark{width:5.6cqw;height:5.6cqw;flex:none;border-radius:50%;box-shadow:0 0 0 .5cqw rgba(255,255,255,.85)}
+.shead .wm{font-weight:800;font-size:4cqw;letter-spacing:-.01em;margin-right:1cqw}
+.shead .sp{flex:1}
+.shead .ttl{white-space:nowrap;opacity:.85}
+.shead .tlogo{height:4.1cqw;margin-right:1cqw}
+.shead .seg{background:rgba(255,255,255,.16);padding:.6cqw}
+.shead .seg button{font-size:2.8cqw;padding:1cqw 2.2cqw;opacity:.8;color:inherit}
+.shead .seg button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.story.light .shead .seg{background:rgba(45,30,29,.08)}
+.story.light .shead .seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+@container (max-width:470px){.shead .ttl{display:none}}
+.shead > button{width:8.4cqw;height:8.4cqw;border-radius:50%;display:grid;place-items:center;font-size:4cqw}
+.shead > button:hover{background:rgba(255,255,255,.14)}
+.story.light .pb{background:rgba(45,30,29,.16)} .story.light .pb i{background:var(--ink)}
+.story.light .shead{color:var(--ink)}
+.taps{position:absolute;inset:0;z-index:1}
+
+.card{position:absolute;inset:0;padding:19cqw 7.5cqw 8cqw;display:flex;flex-direction:column;overflow:hidden;
+  opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;pointer-events:none}
+.card.on{opacity:1;visibility:visible}
+.card a,.card button{pointer-events:auto}
+.card > *{position:relative;z-index:2}
+.card > .deco{position:absolute;inset:0;z-index:0;pointer-events:none}
+.card::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:var(--pat);background-size:var(--ps,22cqw);opacity:var(--po,.14)}
+.bg-pink{background:var(--pink);color:#fff;--pat:var(--pat-snow);--po:.16}
+.bg-navy{background:var(--navy);color:var(--snow);--pat:var(--pat-stars);--po:.2}
+.bg-night{background:radial-gradient(130% 80% at 50% 0%,#553B39 0%,#2B1C1F 70%);color:var(--snow);--pat:var(--pat-snow);--po:.07}
+.bg-paper{background:var(--paper);color:var(--ink);--pat:var(--pat-holly);--po:.5;--ps:30cqw}
+.bg-purple{background:var(--purple);color:#fff;--pat:var(--pat-stars);--po:.16}
+.bg-gold{background:var(--gold);color:var(--navy2);--pat:var(--pat-snow);--po:.32}
+.card > .band{position:absolute;z-index:0;pointer-events:none;width:90cqw;height:8cqw;background:repeating-linear-gradient(90deg,var(--rose) 0 3.2cqw,#fff 3.2cqw 6.4cqw);
+  box-shadow:0 1cqw 2cqw rgba(0,0,0,.12)}
+.lbl{font-size:3.4cqw;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.h{font-weight:800;font-size:10.4cqw;line-height:.98;letter-spacing:-.035em}
+.h em,.p em{font-family:var(--serif);font-style:italic;font-weight:700;letter-spacing:0;font-size:1.1em}
+.p{font-size:4.5cqw;line-height:1.36;font-weight:500}
+.giant{font-weight:900;line-height:.78;letter-spacing:-.07em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:1.4cqw;font-weight:800;font-size:3.6cqw;padding:1.6cqw 3cqw;border-radius:99px}
+.src{font-size:2.9cqw;opacity:.7;line-height:1.35}
+.mt1{margin-top:3cqw}.mt2{margin-top:5cqw}.mt3{margin-top:8cqw}.auto{margin-top:auto}
+.card.on .rv{animation:rise .75s cubic-bezier(.2,.85,.2,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes rise{from{opacity:0;transform:translateY(7cqw)}}
+.card.on .pop{animation:pop .8s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(-8deg)}}
+.spinme{animation:spin 30s linear infinite}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -1.6cqw}}
+
+.c1 .h{font-size:13cqw}
+.c1 .tagline{font-family:var(--serif);font-style:italic;font-weight:700;font-size:7cqw;line-height:1.1;color:var(--gold3)}
+.c1 .h{font-size:11.6cqw}
+@container (min-aspect-ratio:9/17){.c1 .fan{height:50cqw}.c1 .fan img{width:26cqw}.c1 .fan img:nth-child(2){left:28cqw}.c1 .fan img:nth-child(3){left:56cqw}}
+.fan{position:relative;height:62cqw;margin-top:auto}
+.fan img{position:absolute;bottom:0;width:30cqw;border-radius:3.4cqw;box-shadow:0 3cqw 6cqw rgba(0,0,0,.35)}
+.fan img:nth-child(1){left:0;transform:rotate(-9deg)}
+.fan img:nth-child(2){left:27cqw;bottom:5cqw;z-index:2;transform:rotate(1deg)}
+.fan img:nth-child(3){left:54cqw;transform:rotate(9deg)}
+.rows{list-style:none;margin-top:4cqw;display:flex;flex-direction:column;gap:3cqw}
+.rows li{display:flex;align-items:baseline;gap:4cqw;border-top:.35cqw solid rgba(247,250,251,.18);padding-top:3cqw}
+.rows .n{font-weight:900;font-size:12cqw;line-height:.8;letter-spacing:-.05em;color:var(--gold);width:16cqw;flex:none;font-variant-numeric:tabular-nums}
+.rows li > span:last-child{font-size:4.3cqw;line-height:1.3;font-weight:600}
+.more{margin-top:4cqw;font-size:3.7cqw;line-height:1.35;font-weight:600;background:rgba(247,250,251,.1);border-radius:3cqw;padding:3cqw 3.6cqw}
+.more b{color:var(--gold3)}
+.ideas{list-style:none;margin-top:5cqw;display:flex;flex-direction:column}
+.ideas li{display:flex;align-items:center;gap:3cqw;padding:3cqw 0;border-top:.35cqw solid rgba(45,30,29,.14)}
+.ideas li:last-child{border-bottom:.35cqw solid rgba(45,30,29,.14)}
+.ideas .n{font-weight:900;font-size:4cqw;color:var(--pink);width:6cqw;flex:none}
+.ideas b{flex:1;font-weight:700;font-size:4.3cqw;line-height:1.15;letter-spacing:-.01em}
+.ideas i{font-style:normal;font-weight:800;font-size:3.1cqw;line-height:1.2;text-align:right;white-space:nowrap;background:var(--navy);color:var(--snow);padding:1cqw 2.2cqw;border-radius:2.4cqw;flex:none}
+.shot{position:absolute;z-index:1;width:40cqw;right:-3cqw;bottom:-30cqw;border-radius:4cqw;transform:rotate(6deg);border:1.2cqw solid #fff;box-shadow:0 4cqw 8cqw rgba(0,0,0,.25)}
+.phone{position:absolute;z-index:1;width:44cqw;right:-4cqw;bottom:-14cqw;transform:rotate(-7deg);border-radius:5cqw;filter:drop-shadow(0 4cqw 6cqw rgba(0,0,0,.45))}
+.team{position:absolute;z-index:1;width:34cqw;right:-2cqw;bottom:-2cqw;border-radius:4cqw;transform:rotate(5deg);border:1cqw solid #fff;box-shadow:0 3cqw 6cqw rgba(0,0,0,.25)}
+.gold{color:var(--gold3)}
+.math{font-weight:700;font-size:4.4cqw;line-height:1.4;white-space:nowrap}
+.quote{font-family:var(--serif);font-style:italic;font-weight:700;font-size:7cqw;line-height:1.1}
+.quote small{display:block;font-family:var(--sans);font-style:normal;font-weight:600;font-size:3.3cqw;opacity:.75;margin-top:1.4cqw;letter-spacing:0}
+.btns{display:flex;flex-direction:column;gap:2.4cqw;margin-top:5cqw}
+.btn{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-weight:800;font-size:4.4cqw;padding:3.5cqw 5cqw;border-radius:99px;background:#fff;color:var(--pink3)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 .5cqw rgba(255,255,255,.6)}
+.btn:hover{transform:translateY(-.4cqw)}
+.replay{font-size:3.4cqw;font-weight:700;opacity:.85;text-decoration:underline;margin-top:3cqw;align-self:flex-start}
+
+@media (max-height:720px){
+  .intro{margin-top:84px}
+  .intro h1{font-size:clamp(34px,6vw,64px);margin:10px 0}
+  .intro p{font-size:14px}
+  .giftwrap{margin-top:14px;width:240px;height:220px}
+  .gift{--gs:13px}
+  .hint{margin-top:16px;margin-bottom:96px}
+  .hint button{padding:12px 22px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  .gift,.hint button,.bulb,.spinme,.float,.rays svg,.bokeh i,.dropin{animation:none!important}
+}
+
+/* ───────── GIF stage (?gif, ?gif&sq): every motion on one 6.4 s loop ───────── */
+#gifStage{display:none}
+body.gifmode{background:#000}
+body.gifmode > *:not(#gifStage){display:none!important}
+body.gifmode #gifStage{display:block;position:fixed;left:0;top:0;width:600px;height:400px;overflow:hidden;
+  background:radial-gradient(120% 110% at 75% 100%,#7F554F 0%,#2B1C1F 54%,#1C1213 100%);font-family:var(--sans);color:var(--snow)}
+body.gifmode.sq #gifStage{height:600px;background:radial-gradient(110% 90% at 50% 100%,#7F554F 0%,#2B1C1F 54%,#1C1213 100%)}
+#gifStage *{animation-duration:6.4s;animation-iteration-count:infinite;animation-timing-function:linear}
+.gs-flake{position:absolute;top:-8px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);animation-name:gsfall!important;animation-duration:var(--du)!important}
+@keyframes gsfall{from{transform:translate(0,0)}to{transform:translate(var(--dx),var(--fall))}}
+.gs-garland{position:absolute;inset:0 0 auto 0;height:70px;z-index:1}
+.gs-garland svg{position:absolute;left:0;top:0}
+.gs-bulb{position:absolute;width:8px;height:11px;border-radius:50% 50% 45% 45%;transform:translate(-50%,-1px);background:var(--c);box-shadow:0 0 9px 2px var(--c);
+  animation-name:gstw!important;animation-duration:1.6s!important;animation-delay:var(--dl)!important;animation-timing-function:ease-in-out!important}
+@keyframes gstw{0%,100%{opacity:1}50%{opacity:.4}}
+.gs-drift{position:absolute;left:0;right:0;bottom:0;height:54px;z-index:1}
+.gs-drift svg{width:100%;height:100%;display:block}
+.gs-copy{position:absolute;left:38px;top:96px;width:300px;z-index:2}
+.gs-copy .k{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:7px}
+.gs-copy .k{flex-direction:column;align-items:flex-start;gap:9px}
+.gs-copy .k .tlogo{height:17px;color:var(--snow)}
+body.sq .gs-copy .k{align-items:center}
+.gs-copy h2{font-weight:800;font-size:48px;line-height:.95;letter-spacing:-.035em;margin:12px 0 12px}
+.gs-copy h2 em{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--gold3);font-size:1.12em}
+.gs-copy p{font-size:14.5px;line-height:1.4;opacity:.9}
+.gs-pill{display:inline-block;margin-top:18px;background:var(--snow);color:var(--pink3);font-weight:800;font-size:14.5px;padding:11px 20px;border-radius:99px;box-shadow:0 8px 22px rgba(212,166,71,.35);
+  animation-name:gspulse!important;animation-duration:1.6s!important;animation-timing-function:ease-in-out!important}
+@keyframes gspulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.gs-from{position:absolute;left:38px;bottom:15px;font-size:11px;font-weight:800;color:var(--navy);letter-spacing:.02em;z-index:2}
+.gs-gw{position:absolute;left:384px;bottom:42px;width:160px;height:140px;z-index:2}
+body.sq .gs-copy{left:0;right:0;top:70px;width:auto;text-align:center}
+body.sq .gs-copy .k{justify-content:center}
+body.sq .gs-copy h2{font-size:52px;margin:12px 0 10px}
+body.sq .gs-copy p{max-width:380px;margin:0 auto}
+body.sq .gs-pill{margin-top:14px}
+body.sq .gs-gw{left:220px;bottom:38px}
+body.sq .gs-from{left:0;right:0;text-align:center;bottom:14px}
+.gs-gw .gift{--gs:10px;animation:gswig 6.4s linear infinite}
+@keyframes gswig{0%,8.59%{transform:rotate(0)}10.16%{transform:rotate(-4deg)}11.72%{transform:rotate(4deg)}13.28%{transform:rotate(-3deg)}14.84%{transform:rotate(2deg)}16.41%,21.09%{transform:rotate(0)}22.66%{transform:rotate(-3deg)}24.22%{transform:rotate(3deg)}25.78%,100%{transform:rotate(0)}}
+.gs-gw .g-lid{animation-name:gslid!important;transition:none}
+@keyframes gslid{
+  0%,29.69%{transform:none;opacity:1;animation-timing-function:cubic-bezier(.3,.7,.2,1)}
+  38.28%{transform:translate(-50px,-120px) rotate(-30deg);opacity:1}
+  42.19%,89.06%{transform:translate(-56px,-140px) rotate(-34deg);opacity:0}
+  89.84%{transform:translate(0,-90px);opacity:0;animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  90.63%{opacity:1}
+  94.53%{transform:translate(0,0)}
+  96.09%{transform:translate(0,-6px)}
+  97.66%,100%{transform:none;opacity:1}}
+.gs-gw .g-tag{font-size:.6em}
+.gs-rays{position:absolute;left:80px;top:40px;width:420px;height:420px;margin:-210px 0 0 -210px;animation-name:gsrays!important}
+@keyframes gsrays{0%,29.69%{opacity:0;transform:scale(.1) rotate(0)}36.72%{opacity:.85;transform:scale(1) rotate(6deg)}89.06%{opacity:.85;transform:scale(1) rotate(40deg)}93.75%,100%{opacity:0;transform:scale(.2) rotate(46deg)}}
+.gs-card{position:absolute;left:50%;bottom:40px;width:78px;height:100px;margin-left:-39px;border-radius:9px;padding:9px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 22px rgba(0,0,0,.4);opacity:0}
+.gs-card b{font-weight:900;font-size:30px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.gs-card span{font-size:9px;font-weight:800;line-height:1.15;margin-top:4px}
+.gs-c1{background:var(--navy);color:var(--snow);animation-name:gsc1!important} .gs-c1 b{color:var(--gold);font-size:24px}
+.gs-c2{background:var(--rose);color:#fff;animation-name:gsc2!important}
+.gs-c3{background:var(--snow);color:var(--ink);animation-name:gsc3!important;width:88px;margin-left:-44px} .gs-c3 b{color:var(--pink);font-size:16px}
+@keyframes gsc1{0%,31.25%{opacity:0;transform:translateY(10px) scale(.3)}32%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}40.63%,85.94%{opacity:1;transform:translate(-80px,-112px) rotate(-12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc2{0%,33.59%{opacity:0;transform:translateY(10px) scale(.3)}34.4%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}42.97%,85.94%{opacity:1;transform:translate(0,-142px) rotate(2deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc3{0%,35.94%{opacity:0;transform:translateY(10px) scale(.3)}36.7%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}45.31%,85.94%{opacity:1;transform:translate(72px,-104px) rotate(12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+.gs-conf{position:absolute;left:80px;top:46px;width:var(--w);height:var(--h);background:var(--c);border-radius:1px;opacity:0;animation-name:gsconf!important}
+@keyframes gsconf{0%,30.47%{opacity:0;transform:translate(0,0) rotate(0)}31.2%{opacity:1;animation-timing-function:cubic-bezier(.1,.7,.3,1)}
+  42.19%{transform:translate(var(--x),var(--y)) rotate(calc(var(--r)*.4));animation-timing-function:cubic-bezier(.5,0,.8,.6)}
+  84.38%{opacity:1}87.5%,100%{opacity:0;transform:translate(calc(var(--x)*1.35),calc(var(--y) + 290px)) rotate(var(--r))}}
+</style>
+</head>
+<body>
+
+<!-- ───────── the gift ───────── -->
+<main class="scene" id="scene">
+  <div class="bokeh" id="bokeh" aria-hidden="true"></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="garland" id="garland" aria-hidden="true"></div>
+  <div class="intro">
+    <div class="kick"><span class="tlogo" style="width:113px" aria-label="Traininpink"></span><span data-k="kick"></span></div>
+    <h1 data-k="h1"></h1>
+    <p data-k="introP"></p>
+  </div>
+  <div class="giftwrap">
+    <div class="rays" aria-hidden="true"><svg viewBox="-100 -100 200 200" id="raysSvg"></svg></div>
+    <div class="mini m1" aria-hidden="true"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="mini m2" aria-hidden="true"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="mini m3" aria-hidden="true"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div class="dropin">
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open the gift">
+      <div class="g-shadow"></div>
+      <div class="g-box"><i class="rib-h"></i><i class="rib-v"></i></div>
+      <div class="g-lid"><i class="rib-v"></i>
+        <svg class="cap" viewBox="0 0 160 19" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C 6 2, 18 0, 30 3 C 42 -1, 58 1, 70 4 C 84 0, 100 0, 112 3 C 126 0, 146 1, 158 7 C 161 11, 157 13, 152 12 C 150 17, 144 18, 142 13 C 128 14, 118 12, 104 14 C 100 19, 92 19, 90 14 C 70 15, 52 12, 36 14 C 33 18, 26 18, 25 13 C 16 14, 6 14, 2 9 Z" fill="#FCFAF7"/><path d="M8 6 C 30 2, 60 3, 90 4 C 120 3, 140 3, 154 6" stroke="#fff" stroke-width="1.5" fill="none" opacity=".8"/></svg>
+        <svg class="bow" viewBox="0 0 120 72" aria-hidden="true">
+          <defs><linearGradient id="bg1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F7D980"/><stop offset="1" stop-color="#9E7329"/></linearGradient></defs>
+          <path d="M57 54 L40 72 L49 72 L60 58 Z M63 54 L80 72 L71 72 L60 58 Z" fill="#9E7329"/>
+          <path d="M60 50 C34 6 2 14 10 42 C16 62 44 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C86 6 118 14 110 42 C104 62 76 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C42 26 24 24 22 38" stroke="#9E7329" stroke-width="2.5" fill="none" opacity=".6"/>
+          <path d="M60 50 C78 26 96 24 98 38" stroke="#9E7329" stroke-width="2.5" fill="none" opacity=".6"/>
+          <path d="M22 22 C 26 16, 34 14, 40 18" stroke="#FCFAF7" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M80 18 C 88 13, 96 15, 99 20" stroke="#FCFAF7" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <ellipse cx="60" cy="51" rx="10" ry="9" fill="#D4A647" stroke="#9E7329" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="g-tag"><b data-k="tagTo"></b><span data-k="tagFrom"></span></div>
+    </div>
+    </div>
+  </div>
+  <div class="hint">
+    <button id="openBtn" data-k="openBtn"></button>
+    <small data-k="openSmall"></small>
+  </div>
+  <div class="drift" aria-hidden="true"><svg viewBox="0 0 1000 92" preserveAspectRatio="none">
+    <path d="M0 40 C 90 18, 170 46, 260 30 S 430 12, 520 34 S 700 50, 790 26 S 940 20, 1000 32 L1000 92 L0 92 Z" fill="#E7DCD4"/>
+    <path d="M0 52 C 120 30, 230 60, 350 44 S 560 30, 680 50 S 880 38, 1000 46 L1000 92 L0 92 Z" fill="#F8F5F4"/>
+  </svg></div>
+  <div class="bar">
+    <span class="brand" data-k="brand"></span>
+    <span class="right">
+      <span class="seg" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="it">IT</button></span>
+      <a class="skip" href="./" data-k="skip"></a>
+    </span>
+  </div>
+</main>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- ───────── the story ───────── -->
+<div class="storywrap" id="wrap" aria-hidden="true">
+  <button class="side prev" id="sPrev" aria-label="Previous card">‹</button>
+  <div class="story" id="story" role="region" aria-label="Traininpink Wrapped 2026">
+    <div class="bars" id="bars"></div>
+    <div class="shead">
+      <img class="pmark" src="assets/brand/appstore-icon.jpg" alt=""><span class="tlogo" style="width:21cqw" role="img" aria-label="Traininpink"></span><span class="ttl">Wrapped 2026</span><span class="sp"></span>
+      <span class="seg" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="it">IT</button></span>
+      <button id="pauseBtn" aria-label="Pause">❚❚</button>
+      <button id="closeBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="taps" id="taps"></div>
+
+    <!-- 1 · intro -->
+    <section class="card bg-pink c1" data-ms="6500">
+      <div class="lbl rv">Traininpink Wrapped · 2026</div>
+      <div class="h mt2 rv" style="--d:120" data-k="c1h"></div>
+      <div class="tagline mt2 rv" style="--d:260" data-k="c1t"></div>
+      <div class="p mt2 rv" style="--d:420;opacity:.92" data-k="c1p"></div>
+      <div class="fan rv" style="--d:520">
+        <img src="assets/brand/appstore-shot-1.jpg" alt="">
+        <img src="assets/brand/appstore-shot-4.jpg" alt="">
+        <img src="assets/brand/appstore-shot-5.jpg" alt="">
+      </div>
+    </section>
+
+    <!-- 2 · what members love -->
+    <section class="card bg-navy" data-ms="8000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c2l"></div>
+      <div class="giant mt2 pop" style="font-size:44cqw;--d:150"><span data-count="4.84" data-dec="1">4.8</span><span style="color:var(--gold);font-size:.55em;vertical-align:.5em;letter-spacing:0">★</span></div>
+      <div class="p mt1 rv" style="--d:300" data-k="c2p"></div>
+      <div class="quote mt3 rv" style="--d:450">“L’unica app che mi ha dato la costanza di allenarmi”<small data-k="c2q1"></small></div>
+      <div class="quote mt2 rv" style="--d:560">“Pian piano sto vedendo il mio corpo cambiare”<small data-k="c2q2"></small></div>
+      <div class="p auto rv" style="--d:760;font-weight:700" data-k="c2e"></div>
+    </section>
+
+    <!-- 3 · what the year said -->
+    <section class="card bg-night" data-ms="9500">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c3l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c3h"></div>
+      <ol class="rows">
+        <li class="rv" style="--d:250"><span class="n" data-count="86">86</span><span data-k="c3a"></span></li>
+        <li class="rv" style="--d:400"><span class="n" data-count="80">80</span><span data-k="c3b"></span></li>
+        <li class="rv" style="--d:550"><span class="n" data-count="60">60</span><span data-k="c3c"></span></li>
+      </ol>
+      <div class="more rv" style="--d:680" data-k="c3m"></div>
+      <div class="src auto rv" style="--d:800" data-k="c3s"></div>
+    </section>
+
+    <!-- 4 · first launch -->
+    <section class="card bg-paper" data-ms="7500" data-light>
+      <i class="band" style="left:-36cqw;bottom:4cqw;transform:rotate(38deg);width:64cqw"></i>
+      <div class="lbl rv" style="color:var(--pink)" data-k="c4l"></div>
+      <div class="giant pop" style="font-family:var(--serif);font-style:italic;font-weight:700;font-size:62cqw;line-height:.8;color:var(--pink);--d:150;margin-top:2cqw">1</div>
+      <div class="h rv" style="--d:300;font-size:8.2cqw;max-width:54cqw" data-k="c4h"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:52cqw" data-k="c4p"></div>
+      <img class="phone float rv" style="--d:300;width:37cqw;bottom:-10cqw" src="assets/wrapped/tp-today.jpg" alt="">
+    </section>
+
+    <!-- 5 · prices -->
+    <section class="card bg-pink" data-ms="8500">
+      <div class="lbl rv" data-k="c5l"></div>
+      <div class="math mt2 rv" style="--d:100" data-k="c5m"></div>
+      <div class="giant mt2 pop" style="font-size:25cqw;--d:250"><span data-count="39.95" data-dec="2" data-sep=",">39,95</span><span style="font-size:.42em;letter-spacing:-.02em"> €</span></div>
+      <div class="h rv" style="--d:350;font-size:7.2cqw;max-width:52cqw;margin-top:3cqw" data-k="c5h"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:44cqw" data-k="c5p"></div>
+      <div class="mt2 rv" style="--d:550"><span class="chip" style="background:#fff;color:var(--pink3)" data-k="c5chip"></span></div>
+      <div class="src auto rv" style="--d:650;max-width:46cqw;opacity:.85" data-k="c5s"></div>
+      <img class="phone float rv" style="--d:300;width:36cqw;bottom:-6cqw" src="assets/hero/paywall-b.png" alt="">
+    </section>
+
+    <!-- 6 · five ideas -->
+    <section class="card bg-paper" data-ms="9500" data-light>
+      <i class="band" style="right:-40cqw;bottom:2cqw;transform:rotate(-38deg);width:60cqw"></i>
+      <div class="lbl rv" style="color:var(--pink)" data-k="c6l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c6h"></div>
+      <ol class="ideas">
+        <li class="rv" style="--d:250"><span class="n">01</span><b data-k="i1"></b><i data-k="i1r"></i></li>
+        <li class="rv" style="--d:350"><span class="n">02</span><b data-k="i2"></b><i data-k="i2r"></i></li>
+        <li class="rv" style="--d:450"><span class="n">03</span><b data-k="i3"></b><i data-k="i3r"></i></li>
+        <li class="rv" style="--d:550"><span class="n">04</span><b data-k="i4"></b><i data-k="i4r"></i></li>
+        <li class="rv" style="--d:650"><span class="n">05</span><b data-k="i5"></b><i data-k="i5r"></i></li>
+      </ol>
+      <div class="src auto rv" style="--d:800" data-k="c6s"></div>
+    </section>
+
+    <!-- 7 · biggest idea -->
+    <section class="card bg-night" data-ms="8000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c7l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.4cqw" data-k="c7h"></div>
+      <div class="giant mt2 pop gold" style="font-size:17.5cqw;--d:250;letter-spacing:-.05em" data-k="r1020"></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="moreBuys"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:50cqw" data-k="c7p"></div>
+      <img class="phone float rv" style="--d:300" src="assets/wrapped/tp-ask-a.png" alt="">
+    </section>
+
+    <!-- 8 · one more idea: a question -->
+    <section class="card bg-purple" data-ms="8500">
+      <div class="lbl rv" style="color:var(--gold3)" data-k="c8l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.4cqw" data-k="c8h"></div>
+      <div class="p mt2 rv" style="--d:250" data-k="c8p"></div>
+      <div class="quote mt2 rv" style="--d:400;font-size:6.4cqw;max-width:56cqw">“15 minuti al giorno che fanno davvero la differenza”<small data-k="c8q"></small></div>
+      <div class="src auto rv" style="--d:600;max-width:54cqw;opacity:.85" data-k="c8s"></div>
+      <img class="team float rv" style="--d:300" src="assets/crop/session.jpg" alt="">
+    </section>
+
+    <!-- 9 · bonus -->
+    <section class="card bg-gold" data-ms="8500" data-light>
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:40cqw;opacity:.18"><g class="spinme burst" fill="#fff"></g></svg>
+      <div class="lbl rv" style="color:var(--navy)" data-k="c9l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.6cqw" data-k="c9h"></div>
+      <div class="giant mt3 pop" style="font-size:40cqw;color:var(--pink3);--d:250" data-count="13">13</div>
+      <div class="p rv" style="--d:350;font-weight:800" data-k="c9n"></div>
+      <div class="quote mt2 rv" style="--d:420;font-size:6.2cqw">“Adoro anche le sue sfide perché riescono a motivarmi tantissimo”<small data-k="c9q"></small></div>
+      <div class="p mt2 rv" style="--d:500" data-k="c9p"></div>
+      <div class="src auto rv" style="--d:650;opacity:.85" data-k="c9s"></div>
+    </section>
+
+    <!-- 10 · outcome -->
+    <section class="card bg-navy" data-ms="8000">
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:30cqw;opacity:.1"><g class="spinme burst" fill="#D4A647"></g></svg>
+      <div class="lbl rv" style="color:var(--gold)" data-k="c10l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c10h"></div>
+      <div class="giant mt3 pop" style="font-size:19.5cqw;color:var(--gold);--d:250;letter-spacing:-.05em" data-k="r1020"></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="moreBuys"></div>
+      <div class="giant mt2 pop" style="font-size:19.5cqw;color:var(--pink2);--d:400;letter-spacing:-.05em" data-k="r1015"></div>
+      <div class="p rv" style="--d:450;font-weight:800" data-k="arpuLong"></div>
+      <div class="src auto rv" style="--d:600;opacity:.8" data-k="c10s"></div>
+    </section>
+
+    <!-- 11 · end -->
+    <section class="card bg-pink" data-ms="12000" data-end>
+      <div class="lbl rv mt2" data-k="c11l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:12cqw" data-k="c11h"></div>
+      <div class="p mt2 rv" style="--d:250" data-k="c11p"></div>
+      <div class="btns rv" style="--d:400">
+        <a class="btn" href="./?view=proto" data-href="proto"><span data-k="b1"></span><span>→</span></a>
+        <a class="btn ghost" href="./"><span data-k="b2"></span><span>→</span></a>
+        <a class="btn ghost" href="https://adapty.io/schedule-demo" target="_blank" rel="noopener"><span data-k="b3"></span><span>↗</span></a>
+      </div>
+      <button class="replay rv" style="--d:500" id="replay" data-k="replay"></button>
+      <div class="src auto rv" style="--d:600;opacity:.85" data-k="c11s"></div>
+    </section>
+    <canvas id="ssnow" aria-hidden="true"></canvas>
+  </div>
+  <button class="side next" id="sNext" aria-label="Next card">›</button>
+</div>
+
+<!-- ───────── GIF stage (only with ?gif) ───────── -->
+<div id="gifStage" aria-hidden="true">
+  <div id="gsSnow"></div>
+  <div class="gs-garland" id="gsGarland"></div>
+  <div class="gs-copy">
+    <div class="k"><span class="tlogo" style="width:88px"></span><span data-k="kick"></span></div>
+    <h2 data-k="h1"></h2>
+    <p data-k="gifP"></p>
+    <div class="gs-pill" data-k="gifPill"></div>
+  </div>
+  <div class="gs-gw" id="gsGw">
+    <div class="gs-rays"><svg viewBox="-100 -100 200 200" width="420" height="420" id="gsRaysSvg"></svg></div>
+    <div class="gs-card gs-c1"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="gs-card gs-c2"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="gs-card gs-c3"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div id="gsGiftSlot"></div>
+  </div>
+  <div class="gs-drift"><svg viewBox="0 0 600 54" preserveAspectRatio="none">
+    <path d="M0 24 C 60 10, 110 28, 170 18 S 280 6, 340 20 S 460 30, 520 16 S 580 14, 600 20 L600 54 L0 54 Z" fill="#E7DCD4"/>
+    <path d="M0 30 C 80 16, 150 36, 230 26 S 370 18, 450 30 S 560 22, 600 28 L600 54 L0 54 Z" fill="#F8F5F4"/>
+  </svg></div>
+  <div class="gs-from" data-k="brand"></div>
+</div>
+
+<script>
+(() => {
+const Q = new URLSearchParams(location.search);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const COLORS = ['#D2005C','#DFD1C9','#FCFAF7','#D4A647','#A5786A','#F7D980'];
+const store = { get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }, set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} } };
+
+/* ───── words, English first, Italian on the switch (our translation). Every number is traced in the c11s sources line. ───── */
+const T = {
+en: {
+  brand:'Adapty · Holiday growth audit', skip:'Skip to the audit', kick:'To Traininpink · from Adapty',
+  tagTo:'To: Traininpink', tagFrom:'From: Adapty',
+  h1:'Your 2026, <em>wrapped.</em>',
+  introP:'A year of reviews, your prices and five ideas for 2027 inside. Open the box: it takes a minute.',
+  openBtn:'Open your gift', openSmall:'Tap the box · 11 cards · about a minute',
+  mini1n:'4.8★', mini1:'on the Italian App Store', mini2n:'5', mini2:'ideas for 2027', mini3n:'+10–20%', mini3:'purchases',
+  gifP:'What members love, what your prices show and five ideas for 2027.', gifPill:'Open your gift →',
+  c1h:'We spent December with your app.', c1t:'Here’s what we learned, and five ideas for 2027.',
+  c1p:'We read all 363 Italian reviews of the year, your prices and the first launch.',
+  c2l:'What members love', c2p:'<b>5,008 ratings</b> on the Italian App Store.',
+  c2q1:'Italy, May 2026 · “The only app that gave me the consistency to train.”',
+  c2q2:'Italy, July 2026 · “Little by little I’m seeing my body change.”',
+  c2e:'193 reviews this year name Carlotta.',
+  c3l:'Last 12 months · 363 written reviews', c3h:'What members <em>praise most.</em>',
+  c3a:'see a change: a flatter belly, lighter legs, less bloating',
+  c3b:'have never been this consistent: every day, no skipped sessions',
+  c3c:'say it fits a full day: 15 minutes, any hour, anywhere',
+  c3m:'<b>Also loved:</b> the nutrition plan (48), the support team (23). <b>They want more of:</b> two programs at once (4), a next step after a program (4).',
+  c3s:'Counted by reading every Italian App Store review, 1 Dec 2025 to 1 Dec 2026. A review can count twice.',
+  c4l:'The first launch', c4h:'first question for every new member: her training level.',
+  c4p:'Whatever brought her in, she answers “How would you describe your training level?”, then signs up before her first workout.',
+  c5l:'Your prices · Italian App Store', c5m:'1 month: 19,99 € × 6 = 119,94 €<br>6 months: 79,99 €', c5h:'saved every six months on the 6-month plan.',
+  c5p:'That’s 13,33 € a month, 33% less than paying monthly.', c5chip:'Idea 05 · +10–15% ARPU',
+  c5s:'In the US: $99.99 for 6 months is $16.67 a month, 24% under $21.99 monthly (All-Inclusive Access).',
+  c6l:'Inside the box', c6h:'Five ideas <em>for 2027.</em>',
+  i1:'Ask what she wants to change, and say it back', i2:'A first session before the sign-up', i3:'Proof from women with her goal, by the button',
+  i4:'Show the 7 free days as a timeline, one offer per button', i5:'Make the 6-month plan the easy pick',
+  i1r:'+10–20% CR', i2r:'+5–15% CR', i3r:'+5–15% CR', i4r:'+8–15% CR', i5r:'+10–15% ARPU',
+  c6s:'CR = purchases per install. ARPU = revenue per paying member. Ranges are Adapty’s for a change of this size.',
+  c7l:'The biggest gift', c7h:'Ask what she wants to change, <em>and say it back.</em>', r1020:'+10–20%', r1015:'+10–15%', moreBuys:'purchases',
+  c7p:'86 reviews this year describe a change they can see. Ask for hers first, then name it on every screen.',
+  c8l:'One more idea: a question', c8h:'Ask: <em>how much time do you have today?</em>',
+  c8p:'60 reviews this year say it fits a full day. Ask once, then open a 15-minute Express or a 30-minute session to match.',
+  c8q:'A member in Italy, 1 December 2026: “15 minutes a day that really make a difference.” (our translation)',
+  c8s:'A question for the first launch, no range: a test shows what it’s worth.',
+  c9l:'A bonus gift', c9h:'Your challenges <em>keep them coming back.</em>', c9n:'reviews this year praise your challenges.',
+  c9q:'Italy, July 2026 · “I also love her challenges, they motivate me so much.”',
+  c9p:'January is when many people start something new. In 2027, open the first launch on the running challenge.',
+  c9s:'Italian App Store reviews, 1 Dec 2025 to 1 Dec 2026. One of them asks for the running challenge to become a full program.',
+  c10l:'Run together', c10h:'What 2027 <em>could</em> look like.', arpuLong:'revenue per paying member',
+  c10s:'The ideas overlap, so they don’t add up. Each change runs as an A/B test against today’s first launch.',
+  c11l:'That’s a wrap', c11h:'Merry Christmas, <em>Traininpink.</em>',
+  c11p:'From all of us at Adapty. The full audit is one tap away: the prototype in your design, at your prices.',
+  b1:'Open the prototype', b2:'Read the full audit', b3:'Book a demo', replay:'Replay from the start',
+  c11s:'Sources: App Store in Italy (4.84★, 5,008 ratings; Allenamento 6 mesi 79,99 €, 1 mese 19,99 €) and the US (All-Inclusive Access 6 Months $99.99, 1 Month $21.99); 363 Italian reviews, 1 Dec 2025 – 1 Dec 2026, read and translated by us; a public recording of your iOS app. Ideas and ranges: our audit.'
+},
+it: {
+  brand:'Adapty · Growth audit delle feste', skip:'Vai all’audit', kick:'Per Traininpink · da Adapty',
+  tagTo:'Per: Traininpink', tagFrom:'Da: Adapty',
+  h1:'Il tuo 2026, <em>impacchettato.</em>',
+  introP:'Un anno di recensioni, i vostri prezzi e cinque idee per il 2027. Apri il pacco: ci vuole un minuto.',
+  openBtn:'Apri il regalo', openSmall:'Tocca il pacco · 11 schede · circa un minuto',
+  mini1n:'4,8★', mini1:'sull’App Store italiano', mini2n:'5', mini2:'idee per il 2027', mini3n:'+10–20%', mini3:'acquisti',
+  gifP:'Cosa amano le iscritte, cosa dicono i prezzi e cinque idee per il 2027.', gifPill:'Apri il regalo →',
+  c1h:'Abbiamo passato dicembre con la vostra app.', c1t:'Ecco cosa abbiamo imparato, e cinque idee per il 2027.',
+  c1p:'Abbiamo letto tutte le 363 recensioni italiane dell’anno, i vostri prezzi e il primo avvio.',
+  c2l:'Cosa amano le iscritte', c2p:'<b>5.008 valutazioni</b> sull’App Store italiano.',
+  c2q1:'Italia, maggio 2026', c2q2:'Italia, luglio 2026',
+  c2e:'193 recensioni quest’anno nominano Carlotta.',
+  c3l:'Ultimi 12 mesi · 363 recensioni scritte', c3h:'Cosa lodano <em>di più.</em>',
+  c3a:'vedono un cambiamento: pancia più piatta, gambe più leggere, meno gonfiore',
+  c3b:'non sono mai state così costanti: ogni giorno, senza saltare sessioni',
+  c3c:'dicono che sta in una giornata piena: 15 minuti, a ogni ora, ovunque',
+  c3m:'<b>Amati anche:</b> il piano alimentare (48), il team di supporto (23). <b>Vorrebbero di più:</b> due percorsi insieme (4), un passo successivo dopo un percorso (4).',
+  c3s:'Contate leggendo ogni recensione dell’App Store italiano, 1/12/2025 – 1/12/2026. Una recensione può contare due volte.',
+  c4l:'Il primo avvio', c4h:'domanda per ogni nuova iscritta: il suo livello.',
+  c4p:'Qualunque cosa l’abbia portata qui, risponde a “Come descriveresti il tuo livello di allenamento?”, poi si registra prima del primo allenamento.',
+  c5l:'I vostri prezzi · App Store italiano', c5m:'1 mese: 19,99 € × 6 = 119,94 €<br>6 mesi: 79,99 €', c5h:'risparmiati ogni sei mesi con il piano da 6 mesi.',
+  c5p:'Sono 13,33 € al mese, il 33% in meno rispetto al mensile.', c5chip:'Idea 05 · +10–15% ARPU',
+  c5s:'Negli USA: $99.99 per 6 mesi sono $16.67 al mese, il 24% in meno di $21.99 al mese (All-Inclusive Access).',
+  c6l:'Dentro il pacco', c6h:'Cinque idee <em>per il 2027.</em>',
+  i1:'Chiederle cosa vuole cambiare, e ripeterglielo', i2:'Una prima sessione prima della registrazione', i3:'Prove da donne con il suo stesso obiettivo, vicino al pulsante',
+  i4:'I 7 giorni gratis come una timeline, un’offerta per pulsante', i5:'Rendere il piano da 6 mesi la scelta facile',
+  i1r:'+10–20% CR', i2r:'+5–15% CR', i3r:'+5–15% CR', i4r:'+8–15% CR', i5r:'+10–15% ARPU',
+  c6s:'CR = acquisti per installazione. ARPU = ricavo per iscritta pagante. Intervalli di Adapty per un cambiamento di questa portata.',
+  c7l:'Il regalo più grande', c7h:'Chiedile cosa vuole cambiare, <em>e ripetiglielo.</em>', r1020:'+10–20%', r1015:'+10–15%', moreBuys:'acquisti',
+  c7p:'86 recensioni quest’anno descrivono un cambiamento visibile. Chiedi il suo per primo, poi nominalo in ogni schermata.',
+  c8l:'Un’altra idea: una domanda', c8h:'Chiedi: <em>quanto tempo hai oggi?</em>',
+  c8p:'60 recensioni quest’anno dicono che si adatta a giornate piene. Chiedilo una volta, poi apri un Express da 15 minuti o una sessione da 30.',
+  c8q:'Un’iscritta in Italia, 1° dicembre 2026',
+  c8s:'Una domanda per il primo avvio, senza intervallo: un test dirà quanto vale.',
+  c9l:'Un regalo in più', c9h:'Le vostre sfide <em>le fanno tornare.</em>', c9n:'recensioni quest’anno lodano le vostre sfide.',
+  c9q:'Italia, luglio 2026',
+  c9p:'A gennaio in tanti iniziano qualcosa di nuovo. Nel 2027, aprite il primo avvio sulla sfida in corso.',
+  c9s:'Recensioni App Store italiano, dal 1° dicembre 2025 al 1° dicembre 2026. Una di loro chiede che la sfida in corso diventi un percorso completo.',
+  c10l:'Tutto insieme', c10h:'Come <em>potrebbe</em> essere il 2027.', arpuLong:'ricavo per iscritta pagante',
+  c10s:'Le idee si sovrappongono, quindi non si sommano. Ogni cambiamento va in A/B test contro il primo avvio di oggi.',
+  c11l:'È tutto', c11h:'Buon Natale, <em>Traininpink.</em>',
+  c11p:'Da tutti noi di Adapty. L’audit completo è a un tocco: il prototipo nel vostro design, ai vostri prezzi.',
+  b1:'Apri il prototipo', b2:'Leggi l’audit completo', b3:'Prenota una demo', replay:'Ricomincia da capo',
+  c11s:'Fonti: App Store in Italia (4,84★, 5.008 valutazioni; Allenamento 6 mesi 79,99 €, 1 mese 19,99 €) e negli USA (All-Inclusive Access 6 Months $99.99, 1 Month $21.99); 363 recensioni italiane, 1/12/2025 – 1/12/2026, lette da noi; una registrazione pubblica della vostra app iOS. Idee e intervalli: il nostro audit. Testo italiano tradotto da noi.'
+}};
+let lang = (Q.get('lang') || (Q.has('gif') ? '' : store.get('tpw-lang')) || 'en') === 'it' ? 'it' : 'en';
+function applyLang(l){
+  lang = l; document.documentElement.lang = l;
+  $$('[data-k]').forEach(el => { const v = T[l][el.dataset.k]; if (v != null) el.innerHTML = v; });
+  $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  $$('[data-href="proto"]').forEach(a => a.href = './?view=proto' + (l === 'it' ? '&lang=it' : ''));
+  $$('[data-count]').forEach(el => el.textContent = fmt(+el.dataset.count, +(el.dataset.dec||0), el.dataset.sep));
+}
+const fmt = (v, dec, sep) => dec ? v.toFixed(dec).replace('.', sep || (lang === 'it' ? ',' : '.')) : Math.round(v).toLocaleString(lang === 'it' ? 'it-IT' : 'en-US');
+
+
+/* ───── wrapping-paper patterns ───── */
+const uri = s => `url("data:image/svg+xml,${encodeURIComponent(s)}")`;
+function flake(cx, cy, r){ let d=''; for(let k=0;k<6;k++){ const a=k*Math.PI/3, x=cx+r*Math.cos(a), y=cy+r*Math.sin(a);
+  d+=`M${cx} ${cy}L${x.toFixed(1)} ${y.toFixed(1)}`; const bx=cx+r*.55*Math.cos(a), by=cy+r*.55*Math.sin(a);
+  for(const s of [-1,1]){ const b=a+s*.75; d+=`M${bx.toFixed(1)} ${by.toFixed(1)}L${(bx+r*.34*Math.cos(b)).toFixed(1)} ${(by+r*.34*Math.sin(b)).toFixed(1)}`; } } return d; }
+const star4 = (x, y, r) => `M${x} ${y-r}L${x+r*.28} ${y-r*.28}L${x+r} ${y}L${x+r*.28} ${y+r*.28}L${x} ${y+r}L${x-r*.28} ${y+r*.28}L${x-r} ${y}L${x-r*.28} ${y-r*.28}Z`;
+const R = document.documentElement.style;
+R.setProperty('--pat-snow', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><path d='${flake(20,20,10)}${flake(60,58,6.5)}' stroke='#fff' stroke-width='1.7' stroke-linecap='round' fill='none'/><circle cx='62' cy='17' r='2.2' fill='#fff'/><circle cx='18' cy='62' r='1.6' fill='#fff'/></svg>`));
+R.setProperty('--pat-stars', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><path d='${star4(20,22,8)}${star4(60,60,5)}${star4(66,14,2.5)}${star4(14,64,3)}' fill='#D4A647'/></svg>`));
+R.setProperty('--pat-holly', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g opacity='.22'><path d='M30 30 q10 -14 22 -6 q-4 4 0 8 q-12 8 -22 -2z' fill='#2E6B4F'/><path d='M30 30 q-10 -14 -22 -6 q4 4 0 8 q12 8 22 -2z' fill='#1F4D35'/><circle cx='28' cy='33' r='3.4' fill='#D2005C'/><circle cx='34' cy='34' r='3' fill='#D2005C'/></g><path d='${flake(90,88,7)}' stroke='#D2005C' stroke-width='1.4' stroke-linecap='round' fill='none' opacity='.18'/></svg>`));
+R.setProperty('--pat-paper', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><path d='${flake(15,15,6.5)}${flake(45,45,4.5)}' stroke='#fff' stroke-width='1.3' stroke-linecap='round' fill='none' opacity='.42'/><circle cx='46' cy='13' r='1.8' fill='#D4A647' opacity='.85'/><circle cx='13' cy='46' r='1.4' fill='#D4A647' opacity='.85'/></svg>`));
+
+/* ───── rays, bursts ───── */
+function rays(svg, n){
+  let s=''; for(let i=0;i<n;i++){ const a=i*2*Math.PI/n, w=Math.PI/n*.55;
+    s+=`<path d="M0 0 L${100*Math.cos(a-w)} ${100*Math.sin(a-w)} L${100*Math.cos(a+w)} ${100*Math.sin(a+w)} Z" fill="#D4A647" opacity=".3"/>`; }
+  svg.innerHTML = `<defs><radialGradient id="rg${svg.id}"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".95"/><stop offset=".35" stop-color="#D4A647" stop-opacity=".35"/><stop offset="1" stop-color="#D4A647" stop-opacity="0"/></radialGradient></defs>`+s+`<circle r="60" fill="url(#rg${svg.id})"/>`;
+}
+rays($('#raysSvg'), 16); rays($('#gsRaysSvg'), 16);
+$$('.burst').forEach(g => { let p=''; const n=22; for(let i=0;i<n*2;i++){ const r=i%2?30:50, a=i*Math.PI/n; p+=`${(r*Math.cos(a)).toFixed(1)},${(r*Math.sin(a)).toFixed(1)} `; } g.innerHTML=`<polygon points="${p}"/>`; });
+
+/* ───── pine garland with lights (swags), built at real pixel width ───── */
+function garland(el, W, opt){
+  const sw = opt.swags, seg = W / sw, top = opt.top, sag = opt.sag; let seed = opt.seed || 7;
+  const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+  const pt = (i, t) => { const x0 = seg*i, x1 = seg*(i+1), cx = x0 + seg/2;
+    return [ (1-t)*(1-t)*x0 + 2*(1-t)*t*cx + t*t*x1, (1-t)*(1-t)*top + 2*(1-t)*t*(top+sag*2) + t*t*top ]; };
+  const greens = ['#1F4D35','#2E6B4F','#173B2C','#3D7F5C','#24563D'];
+  let needles = '', berries = '';
+  const steps = Math.round(W / 3.2);
+  for (let k = 0; k <= steps; k++) {
+    const g = k / steps * sw, i = Math.min(sw-1, Math.floor(g)), [x, y] = pt(i, g - i);
+    for (let n = 0; n < 4; n++) { const a = rnd() * Math.PI * 2, l = opt.len * (.55 + rnd() * .6);
+      needles += `<path d="M${x.toFixed(1)} ${y.toFixed(1)}l${(Math.cos(a)*l).toFixed(1)} ${(Math.sin(a)*l*.7).toFixed(1)}" stroke="${greens[(k+n)%5]}"/>`; }
+    if (rnd() < .05) berries += `<circle cx="${(x + rnd()*8-4).toFixed(1)}" cy="${(y + rnd()*6-2).toFixed(1)}" r="${opt.berry}" fill="#D2005C"/>`;
+    if (rnd() < .018) berries += `<circle cx="${x.toFixed(1)}" cy="${(y + opt.len*.6).toFixed(1)}" r="${opt.berry*1.8}" fill="#D4A647" stroke="#9E7329" stroke-width="1"/>`;
+  }
+  el.innerHTML = `<svg width="${W}" height="${opt.h}" viewBox="0 0 ${W} ${opt.h}"><g stroke-width="${opt.sw}" stroke-linecap="round">${needles}</g>${berries}</svg>`;
+  const cols = ['#D2005C','#D4A647','#FCFAF7','#F7D980','#E8A0BF']; let k = 0;
+  for (let i = 0; i < sw; i++) for (let j = 1; j <= opt.per; j++) {
+    const t = j / (opt.per + 1), [x, y] = pt(i, t), b = document.createElement('i'); b.className = opt.cls;
+    b.style.cssText = `left:${x.toFixed(1)}px;top:${(y + opt.len*.35).toFixed(1)}px;--c:${cols[k%5]};--dl:${(-(k*.4)%1.6).toFixed(2)}s;--t:${(1.2+(k%3)*.4).toFixed(1)}s;--on:${(.4 + k*.07).toFixed(2)}s`;
+    el.appendChild(b); k++; }
+}
+
+/* ───── GIF mode ───── */
+if (Q.has('gif')) {
+  document.body.classList.add('gifmode'); const SQ = Q.has('sq'); if (SQ) document.body.classList.add('sq');
+  applyLang(lang);
+  $('#gsGiftSlot').appendChild($('#gift').cloneNode(true));
+  const g = $('#gsGiftSlot .gift'); ['id','tabindex','role'].forEach(a => g.removeAttribute(a));
+  g.querySelector('#bg1').id = 'bg2'; g.querySelectorAll('[fill="url(#bg1)"]').forEach(p => p.setAttribute('fill', 'url(#bg2)'));
+  garland($('#gsGarland'), 600, {swags:3, per:5, top:6, sag:20, len:9, sw:2, berry:2.2, h:70, cls:'gs-bulb', seed:5});
+  let seed = 29; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+  const H = SQ ? 600 : 400; let s = '';
+  for (let i = 0; i < (SQ ? 60 : 44); i++) { const du = [3.2, 6.4, 1.6][i % 3];
+    s += `<i class="gs-flake" style="left:${(rnd()*600).toFixed(0)}px;--s:${(2+rnd()*3.2).toFixed(1)}px;--o:${(.35+rnd()*.55).toFixed(2)};--du:${du}s;--dx:${(rnd()*40-20).toFixed(0)}px;--fall:${H+16}px;animation-delay:${(-rnd()*du).toFixed(2)}s"></i>`; }
+  $('#gsSnow').innerHTML = s;
+  let c = ''; for (let i = 0; i < 36; i++) { const a = -Math.PI*(.12+rnd()*.76), v = 90+rnd()*120;
+    c += `<i class="gs-conf" style="--x:${(Math.cos(a)*v).toFixed(0)}px;--y:${(Math.sin(a)*v).toFixed(0)}px;--r:${(rnd()*900-450).toFixed(0)}deg;--w:${(4+rnd()*4).toFixed(1)}px;--h:${(6+rnd()*6).toFixed(1)}px;--c:${COLORS[i%COLORS.length]}"></i>`; }
+  $('#gsGw').insertAdjacentHTML('beforeend', c);
+  window.GIF_MS = 6400; window.GIF_H = H;
+  window.gifAt = ms => document.getAnimations().forEach(a => { a.pause(); a.currentTime = ms; });
+  if (Q.has('t')) requestAnimationFrame(() => gifAt(+Q.get('t')));
+  return;
+}
+
+applyLang(lang);
+
+/* ───── background: bokeh + snow ───── */
+(() => { let h=''; const cols=['#D2005C','#D4A647','#A5786A','#F7D980','#DFD1C9'];
+  for (let i=0;i<11;i++) h += `<i style="--c:${cols[i%5]};width:${60+(i*37)%90}px;height:${60+(i*37)%90}px;left:${(i*89)%100}%;top:${(i*53)%85}%;--t:${9+(i%4)*3}s;--dx:${(i%2?1:-1)*40}px;--dy:${(i%3-1)*30}px"></i>`;
+  $('#bokeh').innerHTML = h; })();
+function snowField(canvas, count, opts = {}){
+  const x = canvas.getContext('2d'); let W, H, F = [];
+  function size(){ const d = devicePixelRatio || 1, r = canvas.getBoundingClientRect(); W = canvas.width = Math.max(1, r.width*d); H = canvas.height = Math.max(1, r.height*d);
+    const n = RM ? Math.round(count()/4) : count();
+    F = Array.from({length:n}, () => { const z = Math.random(); return {x:Math.random()*W, y:Math.random()*H, r:(.8 + z*2.8)*d*(opts.scale||1), v:(.25 + z*1.1)*d, p:Math.random()*6.28, o:(.25 + z*.6)*(opts.alpha||1)}; }); }
+  size(); addEventListener('resize', size);
+  return { size, tick(){ x.clearRect(0,0,W,H);
+    for (const f of F) { if (!RM) { f.y += f.v; f.p += .012; f.x += Math.sin(f.p)*.45; if (f.y > H+5) { f.y = -5; f.x = Math.random()*W; } }
+      x.globalAlpha = f.o; x.beginPath(); x.arc(f.x, f.y, f.r, 0, 6.283); x.fillStyle = '#fff'; x.fill(); } } };
+}
+const S1 = snowField($('#snow'), () => Math.round(Math.min(260, innerWidth/6)));
+const S2 = snowField($('#ssnow'), () => 60, {alpha:.7, scale:.9});
+let storyOpen = false;
+(function frame(){ if (!storyOpen) S1.tick(); else S2.tick(); requestAnimationFrame(frame); })();
+const gOpt = () => ({swags: innerWidth < 700 ? 2 : 4, per: 6, top:8, sag:32, len:16, sw:2.6, berry:3.2, h:110, cls:'bulb'});
+garland($('#garland'), innerWidth, gOpt());
+let gw = innerWidth; addEventListener('resize', () => { if (Math.abs(innerWidth - gw) > 40) { gw = innerWidth; garland($('#garland'), innerWidth, gOpt()); } });
+
+/* ───── confetti ───── */
+const cc = $('#confetti'), cx = cc.getContext('2d'); let bits = [], cRun = false;
+function burst(){
+  if (RM) return; const d = devicePixelRatio || 1; cc.width = innerWidth*d; cc.height = innerHeight*d;
+  const r = $('#gift').getBoundingClientRect(), ox = (r.left + r.width/2)*d, oy = (r.top + r.height*.3)*d;
+  for (let i = 0; i < 200; i++) { const a = -Math.PI*(.1+Math.random()*.8), v = (6+Math.random()*13)*d;
+    bits.push({x:ox, y:oy, vx:Math.cos(a)*v, vy:Math.sin(a)*v, w:(5+Math.random()*6)*d, h:(8+Math.random()*8)*d, r:Math.random()*6, vr:(Math.random()-.5)*.4, c:COLORS[i%COLORS.length], l:1, star: i%7===0}); }
+  if (!cRun) { cRun = true; requestAnimationFrame(cTick); }
+}
+function cTick(){ cx.clearRect(0,0,cc.width,cc.height); const d = devicePixelRatio || 1;
+  bits = bits.filter(b => b.l > 0 && b.y < cc.height+40);
+  for (const b of bits) { b.vy += .32*d; b.vx *= .985; b.vy *= .985; b.x += b.vx; b.y += b.vy; b.r += b.vr; b.l -= .0055;
+    cx.save(); cx.globalAlpha = Math.max(0, Math.min(1, b.l*2)); cx.translate(b.x, b.y); cx.rotate(b.r); cx.fillStyle = b.c;
+    if (b.star) { cx.beginPath(); const s = b.w*.9; for (let k=0;k<8;k++){ const rr = k%2 ? s*.35 : s, a = k*Math.PI/4; cx.lineTo(Math.cos(a)*rr, Math.sin(a)*rr); } cx.fill(); }
+    else { cx.scale(1, Math.cos(b.r*2)); cx.fillRect(-b.w/2, -b.h/2, b.w, b.h); }
+    cx.restore(); }
+  if (bits.length) requestAnimationFrame(cTick); else { cRun = false; cx.clearRect(0,0,cc.width,cc.height); } }
+
+/* ───── story ───── */
+const cards = $$('.card'), story = $('#story'), wrap = $('#wrap');
+$('#bars').innerHTML = cards.map(() => '<div class="pb"><i></i></div>').join('');
+const fills = $$('#bars i');
+let cur = -1, t0 = 0, elapsed = 0, paused = false, raf = 0;
+function setSW(){ document.documentElement.style.setProperty('--sw', story.offsetWidth + 'px'); }
+function countUp(card){
+  card.querySelectorAll('[data-count]').forEach(el => {
+    const to = +el.dataset.count, from = +(el.dataset.from||0), dec = +(el.dataset.dec||0), t1 = performance.now(), D = RM ? 0 : 1100;
+    const step = now => { const k = D ? Math.min(1, (now-t1)/D) : 1, e = 1 - Math.pow(1-k, 3);
+      el.textContent = fmt(from + (to-from)*e, dec, el.dataset.sep); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); });
+}
+function show(i){
+  i = Math.max(0, Math.min(cards.length-1, i));
+  cards.forEach((c, k) => c.classList.toggle('on', k === i));
+  story.classList.toggle('light', cards[i].hasAttribute('data-light'));
+  fills.forEach((f, k) => f.style.width = k < i ? '100%' : '0%');
+  cur = i; elapsed = 0; t0 = performance.now(); countUp(cards[i]);
+  history.replaceState(null, '', location.pathname + '?card=' + (i+1) + (Q.get('lang') ? '&lang=' + lang : ''));
+}
+function loop(now){
+  if (!storyOpen) return;
+  if (!paused) { const ms = +cards[cur].dataset.ms, e = elapsed + (now - t0);
+    fills[cur].style.width = Math.min(100, e/ms*100) + '%';
+    if (e >= ms) { if (cur < cards.length-1) show(cur+1); else { fills[cur].style.width = '100%'; paused = true; setPauseIcon(); } } }
+  raf = requestAnimationFrame(loop);
+}
+function setPause(p){ if (p === paused) return; if (p) elapsed += performance.now() - t0; else t0 = performance.now(); paused = p; setPauseIcon(); }
+function setPauseIcon(){ const b = $('#pauseBtn'); b.textContent = paused ? '▶' : '❚❚'; b.setAttribute('aria-label', paused ? 'Play' : 'Pause'); }
+function openStory(i = 0){
+  storyOpen = true; wrap.classList.add('on'); wrap.setAttribute('aria-hidden', 'false'); paused = false; setPauseIcon(); setSW(); S2.size();
+  show(i); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+}
+function closeStory(){
+  storyOpen = false; wrap.classList.remove('on'); wrap.setAttribute('aria-hidden', 'true');
+  cards.forEach(c => c.classList.remove('on'));
+  $('#scene').classList.remove('opened'); history.replaceState(null, '', location.pathname);
+}
+let opening = false;
+function openGift(){
+  if (opening) return; opening = true;
+  $('#scene').classList.add('opened'); setTimeout(burst, 180);
+  setTimeout(() => { openStory(0); opening = false; }, RM ? 200 : 1800);
+}
+$('#gift').addEventListener('click', openGift);
+$('#gift').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGift(); } });
+$('#openBtn').addEventListener('click', openGift);
+$('#closeBtn').addEventListener('click', e => { e.stopPropagation(); closeStory(); });
+$('#pauseBtn').addEventListener('click', e => { e.stopPropagation(); setPause(!paused); });
+$('#replay').addEventListener('click', e => { e.stopPropagation(); paused = false; setPauseIcon(); show(0); });
+$$('[data-lang]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); store.set('tpw-lang', b.dataset.lang); applyLang(b.dataset.lang); if (storyOpen) countUp(cards[cur]); }));
+$('#sPrev').addEventListener('click', () => show(cur-1));
+$('#sNext').addEventListener('click', () => { if (cur < cards.length-1) show(cur+1); });
+wrap.addEventListener('click', e => { if (e.target === wrap) closeStory(); });
+
+let holdT = 0, held = false, downX = 0;
+const taps = $('#taps');
+taps.addEventListener('pointerdown', e => { downX = e.clientX; held = false; holdT = setTimeout(() => { held = true; setPause(true); }, 240); });
+taps.addEventListener('pointerup', () => { clearTimeout(holdT);
+  if (held) { setPause(false); return; }
+  const r = story.getBoundingClientRect();
+  if (downX - r.left < r.width*.3) show(cur-1); else if (cur < cards.length-1) show(cur+1); });
+taps.addEventListener('pointerleave', () => { clearTimeout(holdT); if (held) { held = false; setPause(false); } });
+addEventListener('keydown', e => { if (!storyOpen) return;
+  if (e.key === 'ArrowRight') { if (cur < cards.length-1) show(cur+1); } else if (e.key === 'ArrowLeft') show(cur-1);
+  else if (e.key === ' ') { e.preventDefault(); setPause(!paused); } else if (e.key === 'Escape') closeStory(); });
+addEventListener('resize', () => { if (storyOpen) { setSW(); S2.size(); } });
+document.addEventListener('visibilitychange', () => { if (storyOpen && document.hidden) setPause(true); });
+
+/* deep links: ?card=n opens on that card, ?open skips the box */
+if (Q.has('card')) { $('#scene').classList.add('opened'); openStory((+Q.get('card')||1) - 1); }
+else if (Q.has('open')) openGift();
+})();
+</script>
+</body>
+</html>
