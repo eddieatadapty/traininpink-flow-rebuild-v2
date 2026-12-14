@@ -1,0 +1,88 @@
+{
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "⏰ 15 minuti al giorno, un tappetino e 6 settimane.",
+   "headline": "15 minutes a day, a mat and 6 weeks.",
+   "paywall_opens_on": "Your 6 weeks start Monday 11 January, with Today, Before day 7 and Day 7 as a timeline",
+   "note": "today the ad goes to app.traininpink.net; here it opens the app on her 6 weeks and a 5-minute taster before any price"
+  },
+  {
+   "channel": "Meta",
+   "ad": "6 settimane per cambiare davvero. E questa volta la motivazione te la diamo noi.",
+   "headline": "6 weeks to really change. This time, we bring the motivation.",
+   "paywall_opens_on": "Women who started where you are: -62 lbs and -101 lbs, 4.8 from 5,008 ratings in Italy",
+   "note": "logs her starting photo and measurements, with the week-6 check-in on 22 February"
+  },
+  {
+   "channel": "Meta",
+   "ad": "Swollen legs by the end of the day? ☝🏻 It starts from your feet!",
+   "headline": "Swollen legs by the end of the day? It starts from your feet.",
+   "paywall_opens_on": "the 6-month plan, Recommended by Carlotta, $16.67 a month",
+   "note": "today the ad goes to Instagram; here she does the feet routine from the video before the sign-up"
+  }
+ ],
+ "today": {
+  "text": "every install meets the same welcome and the same first question, “How would you describe your training level?”, then sign-up before the first workout",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "six_months": "$99.99",
+  "monthly": "$21.99",
+  "per_month_on_six": "$16.67",
+  "saving": "24%",
+  "it_six_months": "79,99 €",
+  "it_monthly": "19,99 €",
+  "trial": "7 days",
+  "source": "US and Italian App Store listings (in-app purchases); the 7-day trial from the listing"
+ },
+ "asks": [
+  "How would you describe your training level?"
+ ],
+ "paywall": {
+  "headline": "Your 6 weeks start Monday 11 January",
+  "uses_answers": true
+ },
+ "rebuild": "each ad opens its own first launch: the ad’s line first, one question from the ad, a first session before the price, and a paywall with proof, a clear 7-day trial and the 6-month saving",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Ask what she wants to change, and say it back",
+   "screen": "One question",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 2,
+   "title": "A first session before the sign-up",
+   "screen": "First win",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 3,
+   "title": "Proof from women with her goal, by the button",
+   "screen": "Paywall",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 4,
+   "title": "Show the 7 free days as a timeline, one offer per button",
+   "screen": "Paywall",
+   "outcome": "CR +8–15%"
+  },
+  {
+   "n": 5,
+   "title": "Make the 6-month plan the easy pick",
+   "screen": "Paywall",
+   "outcome": "ARPU +10–15%"
+  }
+ ],
+ "outcome": {
+  "purchases": "+10–20%",
+  "arpu": "+10–15%"
+ },
+ "languages": [
+  "en",
+  "it"
+ ],
+ "liveUrl": "https://eddieatadapty.github.io/traininpink-flow-rebuild-v2/"
+}
